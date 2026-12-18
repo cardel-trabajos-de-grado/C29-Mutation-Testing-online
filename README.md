@@ -9,7 +9,7 @@ Aplicación web sencilla para correr pruebas de mutación sobre código Python d
 | Director | Carlos Andrés Delgado Saavedra |
 | Universidad y programa | Universidad del Valle, sede Tuluá. Ingeniería de Sistemas |
 | Año | 2021 |
-| Repositorios del trabajo | [Mutation-Testing-online](https://github.com/cardel-trabajos-de-grado/Mutation-Testing-online) (aplicación web) |
+| Repositorios del trabajo | [C29-Mutation-Testing-online](https://github.com/cardel-trabajos-de-grado/C29-Mutation-Testing-online) (aplicación web) |
 | Repositorio original | [greyngs/Mutation-Testing-online](https://github.com/greyngs/Mutation-Testing-online) |
 
 ![Ejemplo de uso](readme_media/example.gif)
