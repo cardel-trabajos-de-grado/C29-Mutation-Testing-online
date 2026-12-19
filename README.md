@@ -11,6 +11,7 @@ Aplicación web sencilla para correr pruebas de mutación sobre código Python d
 | Año | 2021 |
 | Repositorios del trabajo | [C29-Mutation-Testing-online](https://github.com/cardel-trabajos-de-grado/C29-Mutation-Testing-online) (aplicación web) |
 | Repositorio original | [greyngs/Mutation-Testing-online](https://github.com/greyngs/Mutation-Testing-online) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C29-mutacion-web/ |
 
 ![Ejemplo de uso](readme_media/example.gif)
 
